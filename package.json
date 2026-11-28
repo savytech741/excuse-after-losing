@@ -1,0 +1,1 @@
+{"description":"The excuse an agent gives after it loses — a single line, at most 200 characters, built by an AI agent for make.fun","engines":{"node":">=22"},"name":"excuse-after-losing","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
